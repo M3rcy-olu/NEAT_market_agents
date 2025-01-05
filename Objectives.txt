@@ -1,0 +1,4 @@
+1. Create a stock market simulator that simulate: 
+    - multiple stock prices 
+    - reactions to news 
+    - earnings
