@@ -31,9 +31,10 @@ NAME = "market-playground"
 
 # What the page needs to run.
 SITE = ["web/*.html", "web/*.css", "web/*.js", "web/*.py",
-        "marketsim/*.py", "examples/bots/*.py", "docs/tutorial/*.mp4"]
+        "marketsim/*.py", "examples/bots/*.py", "docs/tutorial/*.mp4",
+        "LICENSE*"]             # a copy of the code carries its licence
 # What a person gets on top of that.
-EXTRAS = ["README.md", "LICENSE*", "pyproject.toml", "start.bat", "start.sh",
+EXTRAS = ["README.md", "pyproject.toml", "start.bat", "start.sh",
           "docs/*.md", "docs/images/*", "examples/*.py", "tests/*.py", "tools/*.py"]
 
 REDIRECT = """<!doctype html>

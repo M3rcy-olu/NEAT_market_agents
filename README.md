@@ -149,3 +149,9 @@ built on [NumPy](https://numpy.org).
 
 Every company, price and headline is invented. Any resemblance to a real
 company is in the statistics only.
+
+## Licence
+
+[MIT](LICENSE). You may use, change and share this, including in your own
+teaching, as long as the copyright notice stays with it. The libraries named
+above are loaded from the web as the page opens and keep their own licences.
