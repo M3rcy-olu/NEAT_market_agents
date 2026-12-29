@@ -1,0 +1,4 @@
+# Scripts keep the line endings their own system needs, wherever they are checked out.
+*.sh   text eol=lf
+*.bat  text eol=crlf
+*.mp4  binary
